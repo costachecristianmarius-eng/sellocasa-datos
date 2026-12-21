@@ -1,0 +1,8 @@
+[
+  {
+    "id": "ejemplo",
+    "nombre": "Agencia de ejemplo (borrar)",
+    "feedUrl": "https://ENLACE-DEL-FEED-KYERO-DE-LA-AGENCIA.xml",
+    "activo": false
+  }
+]
