@@ -79,7 +79,7 @@ function convert(p, agency) {
 
   return {
     id: `${agency.id}-${txt(p.id)}`,
-    agencia: { id: agency.id, nombre: agency.nombre },
+    agencia: { id: agency.id, nombre: agency.nombre, email: agency.email || "", telefono: agency.telefono || "" },
     ref: txt(p.ref),
     operacion: priceFreq === "sale" ? "venta" : "alquiler",
     precio: num(p.price),
