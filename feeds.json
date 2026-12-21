@@ -2,6 +2,8 @@
   {
     "id": "ejemplo",
     "nombre": "Agencia de ejemplo (borrar)",
+    "email": "contacto@agencia-ejemplo.es",
+    "telefono": "983 00 00 00",
     "feedUrl": "https://ENLACE-DEL-FEED-KYERO-DE-LA-AGENCIA.xml",
     "activo": false
   }
